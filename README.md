@@ -29,6 +29,9 @@ across all 37 use cases and 22 industries.
 Free to reuse with credit (CC BY 4.0). The full database, updated every day, is at
 [contextwindows.ai](https://www.contextwindows.ai/case-studies).
 
+The same files are on [GitHub](https://github.com/contextwindows/ai-case-studies-sample) and
+[Hugging Face](https://huggingface.co/datasets/contextwindows/ai-case-studies-sample).
+
 ## Files
 
 | File | What |
